@@ -1,0 +1,10 @@
+product_id,product_category_name,product_name_lenght,product_description_lenght,product_photos_qty,product_weight_g,product_length_cm,product_height_cm,product_width_cm
+product_001,beleza_saude,21,105,2,275,11,6,9
+product_002,informatica_acessorios,22,110,3,350,12,7,10
+product_003,livros_interesse_geral,23,115,4,425,13,8,11
+product_004,beleza_saude,24,120,1,500,14,9,12
+product_005,informatica_acessorios,25,125,2,575,15,10,13
+product_006,livros_interesse_geral,26,130,3,650,16,11,14
+product_007,beleza_saude,27,135,4,725,17,12,15
+product_008,informatica_acessorios,28,140,1,800,18,13,16
+product_009,livros_interesse_geral,29,145,2,875,19,14,17

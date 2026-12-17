@@ -1,0 +1,16 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+customer_001,synthetic_person_001,10001,sample_city_sp,SP
+customer_002,synthetic_person_002,10002,sample_city_rj,RJ
+customer_003,synthetic_person_003,10003,sample_city_mg,MG
+customer_004,synthetic_person_004,10004,sample_city_pr,PR
+customer_005,synthetic_person_005,10005,sample_city_ba,BA
+customer_006,synthetic_person_006,10006,sample_city_sp,SP
+customer_007,synthetic_person_007,10007,sample_city_rj,RJ
+customer_008,synthetic_person_008,10008,sample_city_mg,MG
+customer_009,synthetic_person_009,10009,sample_city_pr,PR
+customer_010,synthetic_person_010,10010,sample_city_ba,BA
+customer_011,synthetic_person_011,10011,sample_city_sp,SP
+customer_012,synthetic_person_012,10012,sample_city_rj,RJ
+customer_013,synthetic_person_001,10013,sample_city_mg,MG
+customer_014,synthetic_person_002,10014,sample_city_pr,PR
+customer_015,synthetic_person_003,10015,sample_city_ba,BA

@@ -1,0 +1,6 @@
+seller_id,seller_zip_code_prefix,seller_city,seller_state
+seller_001,20001,sample_seller_city_1,SP
+seller_002,20002,sample_seller_city_2,RJ
+seller_003,20003,sample_seller_city_3,MG
+seller_004,20004,sample_seller_city_4,PR
+seller_005,20005,sample_seller_city_5,BA

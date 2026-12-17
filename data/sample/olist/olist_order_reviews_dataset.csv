@@ -1,0 +1,25 @@
+review_id,order_id,review_score,review_comment_title,review_comment_message,review_creation_date,review_answer_timestamp
+review_001,order_001,2,Synthetic review,Generated for local development only,2023-01-24,2023-01-25
+review_002,order_002,3,Synthetic review,Generated for local development only,2023-02-07,2023-02-08
+review_003,order_003,4,Synthetic review,Generated for local development only,2023-02-21,2023-02-22
+review_004,order_004,5,Synthetic review,Generated for local development only,2023-03-07,2023-03-08
+review_005,order_005,1,Synthetic review,Generated for local development only,2023-03-21,2023-03-22
+review_006,order_006,2,Synthetic review,Generated for local development only,2023-04-04,2023-04-05
+review_007,order_007,3,Synthetic review,Generated for local development only,2023-04-18,2023-04-19
+review_008,order_008,4,Synthetic review,Generated for local development only,2023-05-02,2023-05-03
+review_009,order_009,5,Synthetic review,Generated for local development only,2023-05-16,2023-05-17
+review_010,order_010,1,Synthetic review,Generated for local development only,2023-05-30,2023-05-31
+review_011,order_011,2,Synthetic review,Generated for local development only,2023-06-13,2023-06-14
+review_012,order_012,3,Synthetic review,Generated for local development only,2023-06-27,2023-06-28
+review_013,order_013,4,Synthetic review,Generated for local development only,2023-07-11,2023-07-12
+review_014,order_014,5,Synthetic review,Generated for local development only,2023-07-25,2023-07-26
+review_015,order_015,1,Synthetic review,Generated for local development only,2023-08-08,2023-08-09
+review_016,order_016,2,Synthetic review,Generated for local development only,2023-08-22,2023-08-23
+review_017,order_017,3,Synthetic review,Generated for local development only,2023-09-05,2023-09-06
+review_018,order_018,4,Synthetic review,Generated for local development only,2023-09-19,2023-09-20
+review_019,order_019,5,Synthetic review,Generated for local development only,2023-10-03,2023-10-04
+review_020,order_020,1,Synthetic review,Generated for local development only,2023-10-17,2023-10-18
+review_021,order_021,2,Synthetic review,Generated for local development only,2023-10-31,2023-11-01
+review_022,order_022,3,Synthetic review,Generated for local development only,2023-11-14,2023-11-15
+review_023,order_023,4,Synthetic review,Generated for local development only,2023-11-28,2023-11-29
+review_024,order_024,5,Synthetic review,Generated for local development only,2023-12-12,2023-12-13

@@ -1,0 +1,88 @@
+version: 2
+models:
+  - name: dim_customer
+    description: One row per stable Olist customer_unique_id.
+    columns:
+      - name: customer_key
+        tests: [not_null, unique]
+  - name: dim_product
+    description: One row per product.
+    columns:
+      - name: product_key
+        tests: [not_null, unique]
+  - name: dim_seller
+    description: One row per seller.
+    columns:
+      - name: seller_key
+        tests: [not_null, unique]
+  - name: dim_date
+    description: One row per calendar day spanning the order data.
+    columns:
+      - name: date_key
+        tests: [not_null, unique]
+  - name: dim_geography
+    description: One row per ZIP prefix using averaged coordinates.
+    columns:
+      - name: geography_key
+        tests: [not_null, unique]
+  - name: dim_payment_type
+    columns:
+      - name: payment_type_key
+        tests: [not_null, unique]
+  - name: fact_orders
+    description: One row per order; item and payment measures are pre-aggregated independently.
+    columns:
+      - name: order_key
+        tests: [not_null, unique]
+      - name: customer_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: purchase_date_key
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+  - name: fact_order_items
+    description: One row per item sequence within an order.
+    columns:
+      - name: order_item_key
+        tests: [not_null, unique]
+      - name: order_key
+        tests:
+          - relationships:
+              arguments:
+                to: ref('fact_orders')
+                field: order_key
+      - name: product_key
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_key
+      - name: seller_key
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_seller')
+                field: seller_key
+  - name: fact_payments
+    description: One row per payment sequence within an order.
+    columns:
+      - name: payment_key
+        tests: [not_null, unique]
+  - name: fact_reviews
+    description: One row per review/order combination.
+    columns:
+      - name: review_key
+        tests: [not_null, unique]
+  - name: fact_deliveries
+    description: One row per order delivery lifecycle.
+    columns:
+      - name: delivery_key
+        tests: [not_null, unique]
+
